@@ -9,7 +9,7 @@ import re
 from typing import Annotated, List, Literal, TypedDict
 from dotenv import load_dotenv
 
-from langchain.chat_models import init_chat_model
+from langchain_openai import ChatOpenAI
 from langchain.chains.combine_documents.reduce import (
     acollapse_docs,
     split_list_of_docs,
@@ -33,8 +33,7 @@ class DocumentSummarizer:
         """Khởi tạo summarizer"""
         # Khởi tạo LLM
         model_name = os.getenv("MODEL_NAME", "gpt-4o-mini")
-        model_provider = os.getenv("MODEL_PROVIDER", "openai")
-        self.llm = init_chat_model(model_name, model_provider=model_provider)
+        self.llm = ChatOpenAI(model=model_name, temperature=0)
 
         # Token limit cho việc collapse
         self.token_max = int(os.getenv("TOKEN_MAX", 1000))

@@ -1,10 +1,16 @@
 TÓM TẮT TÀI LIỆU: Untitled.pdf
 ==================================================
 
-Mô hình ngôn ngữ lớn (LLM) là một bước tiến quan trọng trong lĩnh vực trí tuệ nhân tạo, đặc biệt trong xử lý ngôn ngữ tự nhiên. Được huấn luyện trên khối lượng dữ liệu văn bản khổng lồ, LLM có khả năng hiểu ngữ pháp, ngữ nghĩa và các sắc thái văn hóa, cho phép thực hiện nhiều tác vụ mà không cần huấn luyện riêng. 
+Mô hình ngôn ngữ lớn (LLM) là công nghệ AI tiên tiến, chủ yếu trong lĩnh vực xử lý ngôn ngữ tự nhiên (NLP), với khả năng hiểu ngữ cảnh dài và sinh ra văn bản tự nhiên. Kiến trúc cơ bản của LLM là Transformer, với cơ chế self-attention giúp xác định mối quan hệ giữa các từ. LLM được huấn luyện trên lượng dữ liệu văn bản lớn qua các bước như tokenization, embedding, huấn luyện tự giám sát và suy luận, cho phép chúng hoạt động hiệu quả trong nhiều ứng dụng.
 
-Cơ chế hoạt động của LLM dựa trên kiến trúc Transformer, sử dụng phương pháp self-attention để xác định mối quan hệ giữa các từ. Các bước chính trong quy trình bao gồm tokenization, embedding, mạng Transformer, huấn luyện tự giám sát, và suy luận. Một số mô hình LLM nổi bật hiện nay như GPT, PaLM, Gemini, LLaMA và Claude, mỗi mô hình có những đặc điểm và mục tiêu riêng, từ đa ngữ, mã nguồn mở cho đến an toàn và đạo đức trong AI.
+Các mô hình LLM nổi bật hiện nay bao gồm:
+- **GPT** của OpenAI (phiên bản mới nhất là GPT-4, sắp có GPT-5).
+- **PaLM và Gemini** của Google DeepMind với mục tiêu đa ngữ.
+- **LLaMA** của Meta, mã nguồn mở cho phép cộng đồng phát triển ứng dụng.
+- **Claude** của Anthropic, chú trọng vào an toàn và đạo đức trong AI.
 
-LLM được ứng dụng trong nhiều lĩnh vực như giáo dục, kinh doanh, y tế, lập trình và sáng tạo, giúp tăng hiệu suất lao động và mở rộng khả năng tiếp cận tri thức. Tuy nhiên, chúng cũng đối mặt với nhiều thách thức như độ tin cậy, thiếu minh bạch, vấn đề đạo đức và chi phí huấn luyện. 
+Ứng dụng của LLM rất đa dạng, từ việc tạo trợ giảng ảo trong giáo dục, tự động hóa chăm sóc khách hàng trong kinh doanh, hỗ trợ nghiên cứu trong y tế, sinh mã trong lập trình, đến việc sáng tạo nội dung và dịch thuật. LLM không chỉ nâng cao hiệu suất lao động mà còn mở rộng khả năng tiếp cận tri thức.
 
-Trong tương lai, LLM sẽ tiếp tục phát triển với việc tích hợp đa phương thức, không chỉ xử lý văn bản mà còn hình ảnh và âm thanh. Các xu hướng hiện tại bao gồm tùy chỉnh theo người dùng, nâng cao tính minh bạch và đạo đức thông qua cơ chế giám sát, cùng khả năng suy luận tốt hơn. Sự phát triển của LLM hứa hẹn sẽ thay đổi cách chúng ta làm việc và học tập, đồng thời cần sự hợp tác giữa cộng đồng khoa học, doanh nghiệp và chính phủ để đảm bảo sự phát triển bền vững và an toàn.
+Tuy nhiên, LLM cũng đối mặt với nhiều thách thức như độ tin cậy (có thể phát sinh thông tin sai lệch), vấn đề minh bạch, đạo đức, quyền riêng tư và chi phí huấn luyện cao. Trong tương lai, LLM được dự đoán sẽ tích hợp đa phương thức, xử lý đồng thời văn bản, hình ảnh, âm thanh và video.
+
+Mô hình này đang tiếp tục phát triển với những cải tiến về khả năng tùy chỉnh theo người dùng và tăng cường tính minh bạch. LLM không chỉ thay đổi cách chúng ta giao tiếp với máy tính mà còn ảnh hưởng sâu sắc đến phương thức làm việc và học tập, định hình lại xã hội trong kỷ nguyên số. Để giải quyết các thách thức liên quan đến an toàn và bền vững, cần có sự hợp tác giữa cộng đồng khoa học, doanh nghiệp và chính phủ.

@@ -24,8 +24,13 @@ async def main():
         return
 
     # Khởi tạo processor và summarizer  
-    processor = DocumentProcessor()
-    summarizer = DocumentSummarizer()
+    try:
+        processor = DocumentProcessor()
+        summarizer = DocumentSummarizer()
+    except Exception as e:
+        print(f"❌ Lỗi khởi tạo: {str(e)}")
+        print("Vui lòng kiểm tra lại cấu hình và dependencies")
+        return
 
     # Tìm tất cả tài liệu trong thư mục documents
     documents_dir = Path("documents")
@@ -65,16 +70,30 @@ async def main():
 
             # Tạo tóm tắt
             print("🤖 Đang tạo tóm tắt...")
-            summary = await summarizer.summarize_documents(split_docs)
+            try:
+                summary = await summarizer.summarize_documents(split_docs)
+                if not summary or summary.strip() == "":
+                    print(f"⚠️  Không thể tạo tóm tắt cho: {doc_path.name}")
+                    continue
+            except Exception as e:
+                print(f"❌ Lỗi khi tạo tóm tắt {doc_path.name}: {str(e)}")
+                continue
 
             # Lưu kết quả
-            output_file = Path("output") / f"{doc_path.stem}_summary.txt"
-            with open(output_file, "w", encoding="utf-8") as f:
-                f.write(f"TÓM TẮT TÀI LIỆU: {doc_path.name}\n")
-                f.write("=" * 50 + "\n\n")
-                f.write(summary + "\n")
+            try:
+                output_file = Path("output") / f"{doc_path.stem}_summary.txt"
+                # Đảm bảo thư mục output tồn tại
+                output_file.parent.mkdir(exist_ok=True)
+                
+                with open(output_file, "w", encoding="utf-8") as f:
+                    f.write(f"TÓM TẮT TÀI LIỆU: {doc_path.name}\n")
+                    f.write("=" * 50 + "\n\n")
+                    f.write(summary + "\n")
 
-            print(f"✅ Đã lưu tóm tắt vào: {output_file}")
+                print(f"✅ Đã lưu tóm tắt vào: {output_file}")
+            except Exception as e:
+                print(f"❌ Lỗi khi lưu file {doc_path.name}: {str(e)}")
+                continue
 
         except Exception as e:
             print(f"❌ Lỗi khi xử lý {doc_path.name}: {str(e)}")
