@@ -1,0 +1,10 @@
+TÓM TẮT TÀI LIỆU: Untitled.pdf
+==================================================
+
+Mô hình ngôn ngữ lớn (LLM) là một bước tiến quan trọng trong lĩnh vực trí tuệ nhân tạo, đặc biệt trong xử lý ngôn ngữ tự nhiên. Được huấn luyện trên khối lượng dữ liệu văn bản khổng lồ, LLM có khả năng hiểu ngữ pháp, ngữ nghĩa và các sắc thái văn hóa, cho phép thực hiện nhiều tác vụ mà không cần huấn luyện riêng. 
+
+Cơ chế hoạt động của LLM dựa trên kiến trúc Transformer, sử dụng phương pháp self-attention để xác định mối quan hệ giữa các từ. Các bước chính trong quy trình bao gồm tokenization, embedding, mạng Transformer, huấn luyện tự giám sát, và suy luận. Một số mô hình LLM nổi bật hiện nay như GPT, PaLM, Gemini, LLaMA và Claude, mỗi mô hình có những đặc điểm và mục tiêu riêng, từ đa ngữ, mã nguồn mở cho đến an toàn và đạo đức trong AI.
+
+LLM được ứng dụng trong nhiều lĩnh vực như giáo dục, kinh doanh, y tế, lập trình và sáng tạo, giúp tăng hiệu suất lao động và mở rộng khả năng tiếp cận tri thức. Tuy nhiên, chúng cũng đối mặt với nhiều thách thức như độ tin cậy, thiếu minh bạch, vấn đề đạo đức và chi phí huấn luyện. 
+
+Trong tương lai, LLM sẽ tiếp tục phát triển với việc tích hợp đa phương thức, không chỉ xử lý văn bản mà còn hình ảnh và âm thanh. Các xu hướng hiện tại bao gồm tùy chỉnh theo người dùng, nâng cao tính minh bạch và đạo đức thông qua cơ chế giám sát, cùng khả năng suy luận tốt hơn. Sự phát triển của LLM hứa hẹn sẽ thay đổi cách chúng ta làm việc và học tập, đồng thời cần sự hợp tác giữa cộng đồng khoa học, doanh nghiệp và chính phủ để đảm bảo sự phát triển bền vững và an toàn.
